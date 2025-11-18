@@ -1,0 +1,50 @@
+{
+  "Cereals": {
+    "Cereals": 1.0,
+    "Dairy": 0.8989,
+    "Food Price Index": 0.9698,
+    "Meat": 0.8186,
+    "Oils": 0.9113,
+    "Sugar": 0.753
+  },
+  "Dairy": {
+    "Cereals": 0.8989,
+    "Dairy": 1.0,
+    "Food Price Index": 0.9382,
+    "Meat": 0.8146,
+    "Oils": 0.8751,
+    "Sugar": 0.6821
+  },
+  "Food Price Index": {
+    "Cereals": 0.9698,
+    "Dairy": 0.9382,
+    "Food Price Index": 1.0,
+    "Meat": 0.9047,
+    "Oils": 0.9482,
+    "Sugar": 0.81
+  },
+  "Meat": {
+    "Cereals": 0.8186,
+    "Dairy": 0.8146,
+    "Food Price Index": 0.9047,
+    "Meat": 1.0,
+    "Oils": 0.788,
+    "Sugar": 0.7586
+  },
+  "Oils": {
+    "Cereals": 0.9113,
+    "Dairy": 0.8751,
+    "Food Price Index": 0.9482,
+    "Meat": 0.788,
+    "Oils": 1.0,
+    "Sugar": 0.7267
+  },
+  "Sugar": {
+    "Cereals": 0.753,
+    "Dairy": 0.6821,
+    "Food Price Index": 0.81,
+    "Meat": 0.7586,
+    "Oils": 0.7267,
+    "Sugar": 1.0
+  }
+}
